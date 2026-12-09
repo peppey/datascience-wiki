@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **220/598**
+✅  Articles completed: **222/599**
 
 ---
 
@@ -2089,7 +2089,8 @@
 <details>
 <summary>09 ARCHITECTURES</summary>
 
-- [HEXAGONAL ARCHITECTURE](docs/11-software-engineering/09-architectures/hexagonal-architecture.md)
+- [CLEAN ARCHITECTURE ✅](docs/11-software-engineering/09-architectures/clean-architecture.md)
+- [HEXAGONAL ARCHITECTURE ✅](docs/11-software-engineering/09-architectures/hexagonal-architecture.md)
 - [HONEYCOMB ARCHITECTURE](docs/11-software-engineering/09-architectures/honeycomb-architecture.md)
 - [MICROSERVICES](docs/11-software-engineering/09-architectures/microservices.md)
 - [MONOLITH](docs/11-software-engineering/09-architectures/monolith.md)
