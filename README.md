@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **222/607**
+✅  Articles completed: **224/607**
 
 ---
 
@@ -1504,7 +1504,7 @@
 <details>
 <summary>04 SEARCH ENGINES</summary>
 
-- [ELASTICSEARCH](docs/07-databases/04-search-engines/elasticsearch.md)
+- [ELASTICSEARCH ✅](docs/07-databases/04-search-engines/elasticsearch.md)
 - [VECTOR SEARCH](docs/07-databases/04-search-engines/vector-search.md)
 
 </details>
@@ -1518,7 +1518,7 @@
 <summary>05 DATA WAREHOUSES</summary>
 
 - [DATA WAREHOUSES](docs/07-databases/05-data-warehouses/data-warehouses.md)
-- [SNOWFLAKE](docs/07-databases/05-data-warehouses/snowflake.md)
+- [SNOWFLAKE ✅](docs/07-databases/05-data-warehouses/snowflake.md)
 
 </details>
 
