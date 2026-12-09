@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **222/599**
+✅  Articles completed: **222/607**
 
 ---
 
@@ -2090,10 +2090,18 @@
 <summary>09 ARCHITECTURES</summary>
 
 - [CLEAN ARCHITECTURE ✅](docs/11-software-engineering/09-architectures/clean-architecture.md)
+- [CQRS](docs/11-software-engineering/09-architectures/cqrs.md)
+- [DATA MESH](docs/11-software-engineering/09-architectures/data-mesh.md)
+- [DOMAIN DRIVEN DESIGN](docs/11-software-engineering/09-architectures/domain-driven-design.md)
+- [EVENT DRIVEN ARCHITECTURE](docs/11-software-engineering/09-architectures/event-driven-architecture.md)
 - [HEXAGONAL ARCHITECTURE ✅](docs/11-software-engineering/09-architectures/hexagonal-architecture.md)
 - [HONEYCOMB ARCHITECTURE](docs/11-software-engineering/09-architectures/honeycomb-architecture.md)
+- [LAYERED ARCHITECTURE](docs/11-software-engineering/09-architectures/layered-architecture.md)
 - [MICROSERVICES](docs/11-software-engineering/09-architectures/microservices.md)
 - [MONOLITH](docs/11-software-engineering/09-architectures/monolith.md)
+- [ONION ARCHITECTURE](docs/11-software-engineering/09-architectures/onion-architecture.md)
+- [PEER TO PEER ARCHITECTURE](docs/11-software-engineering/09-architectures/peer-to-peer-architecture.md)
+- [SERVICE ORIENTED ARCHITECTURE](docs/11-software-engineering/09-architectures/service-oriented-architecture.md)
 
 </details>
 
