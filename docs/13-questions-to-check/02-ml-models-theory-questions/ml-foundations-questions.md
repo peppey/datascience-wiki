@@ -197,3 +197,43 @@ Why does a hypothesis class with a larger VC dimension generally require more tr
 ### Question 31
 
 What advantages does Rademacher Complexity have over VC dimension for modern machine learning models?
+
+---
+
+## No Free Lunch Theorem
+
+### Question 32
+
+What does the No Free Lunch Theorem say about the average performance of learning algorithms when no assumptions are made about the data distribution?
+
+---
+
+### Question 33
+
+How do the assumptions of a linear model and a neural network affect which data patterns each may learn well?
+
+---
+
+### Question 34
+
+Why does learning require inductive bias, and how can model assumptions support generalization to unseen examples?
+
+---
+
+## Double Descent
+
+### Question 35
+
+How does the double-descent pattern differ from the classical relationship between model size and test error?
+
+---
+
+### Question 36
+
+How can test error behave as model size becomes very large, contrary to the classical expectation of continued overfitting?
+
+---
+
+### Question 37
+
+What conclusion about generalization would be premature if test error rises for a range of model sizes but later decreases again?

@@ -177,3 +177,51 @@ What is a **rollback**, and when should a deployment be rolled back?
 ### Question 30
 
 What are the main differences between deploying a model **locally**, on a **virtual machine**, in a **container**, and in a **cloud/Kubernetes environment**?
+
+---
+
+## Article: docs/08-deployment/01-fundamentals/containerization.md
+
+### Question 31
+
+How do containers differ from virtual machines in terms of isolation and operating-system overhead?
+
+### Question 32
+
+What are container resource requests and limits, and how do they affect scheduling and runtime behavior?
+
+### Question 33
+
+How do liveness, readiness, and container lifecycle behavior help Kubernetes manage a container?
+
+### Question 34
+
+Why might a Pod contain multiple containers, and how do init containers differ from sidecar containers?
+
+### Question 35
+
+How does container filesystem behavior differ for application data, and what role do volumes or external storage play?
+
+---
+
+## Article: docs/08-deployment/01-fundamentals/deployment-repositories.md
+
+### Question 36
+
+What information belongs in an application repository versus a deployment repository?
+
+### Question 37
+
+How does a deployment repository represent environment-specific deployment configuration?
+
+### Question 38
+
+Why does the deployment repository commonly specify an exact container image version?
+
+### Question 39
+
+How can a deployment repository and Argo CD implement a GitOps workflow?
+
+### Question 40
+
+What responsibilities and audit benefits come from separating application source and deployment configuration?

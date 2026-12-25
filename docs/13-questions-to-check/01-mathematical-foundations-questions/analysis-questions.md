@@ -723,3 +723,67 @@ How does local information, such as derivatives, determine global behavior in an
 ### Question 15
 
 How does analysis provide mathematical foundations for machine learning?
+
+---
+
+## Limits
+
+### Question 1
+
+Why can a limit exist even when the function is undefined at the point being approached?
+
+---
+
+### Question 2
+
+When does a two-sided limit exist, and how do left- and right-hand limits help determine it?
+
+---
+
+### Question 3
+
+How can an indeterminate form such as \(0/0\) be resolved, and when can L'Hôpital's rule be used?
+
+---
+
+### Question 4
+
+How do limits at infinity describe the behavior of a function, and how can the leading terms of a rational function help evaluate one?
+
+---
+
+## Set Theory
+
+### Question 1
+
+How do power sets, Cartesian products, relations, and functions build more complex mathematical objects from sets?
+
+---
+
+### Question 2
+
+How does an equivalence relation partition a set into equivalence classes, and what is the corresponding quotient set?
+
+---
+
+### Question 3
+
+What is the difference between countable and uncountable sets, and how does Cantor's diagonal argument establish that the real numbers are uncountable?
+
+---
+
+### Question 4
+
+How do cardinal numbers and ordinal numbers describe different aspects of infinite sets?
+
+---
+
+### Question 5
+
+What does the axiom of choice assert, and how are the well-ordering theorem and Zorn's lemma related to it?
+
+---
+
+### Question 6
+
+How do sigma-algebras and topologies use collections of subsets to provide foundations for probability and topology?
