@@ -1,5 +1,25 @@
 # Statistics — Questions to Check
 
+## Parametric vs. Nonparametric Methods
+
+### Question 1
+
+How does the model complexity of a parametric method differ from that of a nonparametric method as the sample size grows?
+
+---
+
+### Question 2
+
+How do logistic regression with fixed features and isotonic regression differ in the form they assume for a relationship?
+
+---
+
+### Question 3
+
+How can flexibility affect the data requirements and bias-variance tradeoff of a method?
+
+---
+
 ## Confidence Intervals
 
 ### Question 1

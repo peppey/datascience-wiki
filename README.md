@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **253/634**
+✅  Articles completed: **254/635**
 
 ---
 
@@ -334,6 +334,7 @@
 
 - [CONFIDENCE INTERVALS ✅](docs/01-mathematical-foundations/06-statistics/01-foundations/confidence-intervals.md)
 - [METHOD OF LEAST SQUARES ✅](docs/01-mathematical-foundations/06-statistics/01-foundations/method-of-least-squares.md)
+- [PARAMETRIC VS NONPARAMETRIC METHODS ✅](docs/01-mathematical-foundations/06-statistics/01-foundations/parametric-vs-nonparametric-methods.md)
 
 </details>
 
