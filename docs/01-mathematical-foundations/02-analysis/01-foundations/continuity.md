@@ -34,9 +34,9 @@ A function is **continuous** if it is continuous at every point of its domain.
 
 Ordinary continuity allows the choice of $\delta$ to depend on the point $x$. A function $f:D\to Y$ between metric spaces is **uniformly continuous** on $D$ if:
 
-$
+$$
 \boxed{\forall\varepsilon>0\;\exists\delta>0\;\forall x,y\in D:\quad d_D(x,y)<\delta\;\Rightarrow\;d_Y(f(x),f(y))<\varepsilon}
-$
+$$
 
 For real-valued functions on a subset of $\mathbb{R}$, the distances are absolute differences. The important distinction is the quantifier order:
 
@@ -53,11 +53,11 @@ Every continuous function from a **compact metric space** to a metric space is u
 
 The function $f(x)=x^2$ is continuous on $\mathbb{R}$ but not uniformly continuous there. Take $x_n=n$ and $y_n=n+\frac{1}{n}$ for positive integers $n$. Then
 
-$
+$$
 |x_n-y_n|=\frac{1}{n}\to0,
 \qquad
 |f(y_n)-f(x_n)|=2+\frac{1}{n^2}\to2.
-$
+$$
 
 The inputs become arbitrarily close while their outputs stay separated, contradicting uniform continuity (for example, for $\varepsilon=1$). On any closed bounded interval $[a,b]$, however, $x^2$ is uniformly continuous by Heine–Cantor.
 
