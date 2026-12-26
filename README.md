@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **224/607**
+✅  Articles completed: **253/634**
 
 ---
 
@@ -192,12 +192,6 @@
 - [KKT CONDITIONS ✅](docs/01-mathematical-foundations/03-optimization/06-constrained-optimization/kkt-conditions.md)
 - [LAGRAGIAN ✅](docs/01-mathematical-foundations/03-optimization/06-constrained-optimization/lagragian.md)
 - [PENALTY METHODS](docs/01-mathematical-foundations/03-optimization/06-constrained-optimization/penalty-methods.md)
-
-</details>
-
-<details>
-<summary>07 LINEAR OPTIMIZATION</summary>
-
 
 </details>
 
@@ -1637,12 +1631,6 @@
 <summary>06 CLOUD PLATFORMS</summary>
 
 <details>
-<summary>01 FOUNDATIONS</summary>
-
-
-</details>
-
-<details>
 <summary>02 GCP</summary>
 
 - [FOUNDATIONS ✅](docs/08-deployment/06-cloud-platforms/02-gcp/foundations.md)
@@ -1944,12 +1932,6 @@
 <summary>01 DESIGN PATTERNS</summary>
 
 <details>
-<summary>01 BEHAVIORAL</summary>
-
-
-</details>
-
-<details>
 <summary>02 CREATIONAL</summary>
 
 - [FACTORY PATTERN ✅](docs/11-software-engineering/05-software-design/01-design-patterns/02-creational/factory-pattern.md)
@@ -2034,9 +2016,9 @@
 <summary>03 DATA PROTECTION</summary>
 
 - [AI RISK MANAGEMENT](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/ai-risk-management.md)
-- [ANONYMIZATION AND PSEUDONOMYSATION](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/anonymization-and-pseudonomysation.md)
+- [ANONYMIZATION AND PSEUDONOMYSATION ✅](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/anonymization-and-pseudonomysation.md)
 - [DATENSCHUTZFOLGEABSCHÄTZUNG ✅](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/datenschutzfolgeabschätzung.md)
-- [DSGVO BASICS](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/dsgvo-basics.md)
+- [DSGVO BASICS ✅](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/dsgvo-basics.md)
 - [DSGVO FOR ML AND AI](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/dsgvo-for-ml-and-ai.md)
 - [INTERNATIONAL DATA TRANSFER](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/international-data-transfer.md)
 - [PRIVACY ENGINEERING](docs/11-software-engineering/08-security-and-data-protection/03-data-protection/privacy-engineering.md)
@@ -2320,6 +2302,16 @@
 
 - [ANALYSIS ANSWERS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/analysis-answers.md)
 - [ANALYSIS QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/analysis-questions.md)
+- [FUNCTIONAL ANALYSIS QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/functional-analysis-questions.md)
+- [GEOMETRY QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/geometry-questions.md)
+- [GRAPH THEORY QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/graph-theory-questions.md)
+- [INFORMATION THEORY QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/information-theory-questions.md)
+- [LINEAR ALGEBRA QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/linear-algebra-questions.md)
+- [NUMERICS QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/numerics-questions.md)
+- [OPTIMIZATION QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/optimization-questions.md)
+- [PROBABILITY THEORY QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/probability-theory-questions.md)
+- [STATISTICS QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/statistics-questions.md)
+- [TOPOLOGY QUESTIONS ✅](docs/13-questions-to-check/01-mathematical-foundations-questions/topology-questions.md)
 
 </details>
 
@@ -2331,6 +2323,8 @@
 <details>
 <summary>02 ML MODELS THEORY QUESTIONS</summary>
 
+- [AUDIO PROCESSING QUESTIONS ✅](docs/13-questions-to-check/02-ml-models-theory-questions/audio-processing-questions.md)
+- [DEEP LEARNING QUESTIONS ✅](docs/13-questions-to-check/02-ml-models-theory-questions/deep-learning-questions.md)
 - [ML FOUNDATIONS QUESTIONS ✅](docs/13-questions-to-check/02-ml-models-theory-questions/ml-foundations-questions.md)
 - [TRADITIONAL ML MODELS QUESTIONS ✅](docs/13-questions-to-check/02-ml-models-theory-questions/traditional-ml-models-questions.md)
 
@@ -2344,6 +2338,7 @@
 <details>
 <summary>03 DATA EXPLORATION QUESTIONS</summary>
 
+- [DATA EXPLORATION QUESTIONS ✅](docs/13-questions-to-check/03-data-exploration-questions/data-exploration-questions.md)
 
 </details>
 
@@ -2355,6 +2350,7 @@
 <details>
 <summary>04 DATA ENGINEERING QUESTIONS</summary>
 
+- [DATA ENGINEERING QUESTIONS ✅](docs/13-questions-to-check/04-data-engineering-questions/data-engineering-questions.md)
 
 </details>
 
@@ -2366,6 +2362,7 @@
 <details>
 <summary>05 TRAINING AND OPTIMIZING ML MODELS QUESTIONS</summary>
 
+- [TRAINING AND OPTIMIZING ML MODELS QUESTIONS ✅](docs/13-questions-to-check/05-training-and-optimizing-ml-models-questions/training-and-optimizing-ml-models-questions.md)
 
 </details>
 
@@ -2377,6 +2374,7 @@
 <details>
 <summary>06 EVALUATION QUESTIONS</summary>
 
+- [EVALUATION QUESTIONS ✅](docs/13-questions-to-check/06-evaluation-questions/evaluation-questions.md)
 
 </details>
 
@@ -2388,6 +2386,7 @@
 <details>
 <summary>07 DATABASES QUESTIONS</summary>
 
+- [DATABASES QUESTIONS ✅](docs/13-questions-to-check/07-databases-questions/databases-questions.md)
 
 </details>
 
@@ -2399,8 +2398,10 @@
 <details>
 <summary>08 DEPLOYMENT QUESTIONS</summary>
 
+- [CLOUD PLATFORMS AND SERVICE MESH QUESTIONS ✅](docs/13-questions-to-check/08-deployment-questions/cloud-platforms-and-service-mesh-questions.md)
 - [CONTAINER QUESTIONS ✅](docs/13-questions-to-check/08-deployment-questions/container-questions.md)
 - [FUNDAMENTALS QUESTIONS ✅](docs/13-questions-to-check/08-deployment-questions/fundamentals-questions.md)
+- [KUBERNETES QUESTIONS ✅](docs/13-questions-to-check/08-deployment-questions/kubernetes-questions.md)
 
 </details>
 
@@ -2412,6 +2413,7 @@
 <details>
 <summary>09 MLOPS QUESTIONS</summary>
 
+- [MLOPS QUESTIONS ✅](docs/13-questions-to-check/09-mlops-questions/mlops-questions.md)
 
 </details>
 
@@ -2437,6 +2439,34 @@
 <summary>11 SOFTWARE ENGINEERING QUESTIONS</summary>
 
 <details>
+<summary>01 CLEAN CODE</summary>
+
+- [CLEAN CODE QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/01-clean-code/clean-code-questions.md)
+
+</details>
+
+<details>
+<summary>02 TESTING</summary>
+
+- [TESTING QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/02-testing/testing-questions.md)
+
+</details>
+
+<details>
+<summary>05 SOFTWARE DESIGN</summary>
+
+- [SOFTWARE DESIGN QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/05-software-design/software-design-questions.md)
+
+</details>
+
+<details>
+<summary>07 PERFORMANCE</summary>
+
+- [PERFORMANCE QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/07-performance/performance-questions.md)
+
+</details>
+
+<details>
 <summary>08 SECURITY AND DATA PROTECTION</summary>
 
 - [AUTHENTIFICATION AND AUTORISATION ANSWERS ✅](docs/13-questions-to-check/11-software-engineering-questions/08-security-and-data-protection/authentification-and-autorisation-answers.md)
@@ -2446,16 +2476,26 @@
 
 </details>
 
+<details>
+<summary>09 ARCHITECTURES</summary>
+
+- [ARCHITECTURE QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/09-architectures/architecture-questions.md)
 
 </details>
 
+<details>
+<summary>11 WEB DEVELOPMENT</summary>
 
-</li>
+- [WEB DEVELOPMENT QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/11-web-development/web-development-questions.md)
 
-<li>
+</details>
 
 <details>
-<summary>12 TDA QUESTIONS</summary>
+<summary>13 PROGRAMMING PARADIGMS</summary>
+
+- [PROGRAMMING PARADIGMS QUESTIONS ✅](docs/13-questions-to-check/11-software-engineering-questions/13-programming-paradigms/programming-paradigms-questions.md)
+
+</details>
 
 
 </details>

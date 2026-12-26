@@ -117,3 +117,51 @@ What is the difference between **stateless** and **stateful** containers?
 ### Question 20
 
 How are containers used as a building block for **Kubernetes deployments**?
+
+---
+
+## Article: docs/08-deployment/02-containers/docker.md
+
+### Question 21
+
+How does the Docker image build process turn source files and dependencies into a runnable image?
+
+### Question 22
+
+What is the relationship among a Docker image, a running container, and container lifecycle events?
+
+### Question 23
+
+How do Docker volumes and networking change container data persistence and communication?
+
+### Question 24
+
+How do container registries support image distribution, and why are images useful for machine-learning deployments?
+
+---
+
+## Article: docs/08-deployment/02-containers/docker-compose.md
+
+### Question 25
+
+What problem does a Docker Compose file solve for applications made from multiple services?
+
+### Question 26
+
+How do Compose services, images, ports, environment variables, volumes, and networks relate in an application definition?
+
+### Question 27
+
+How do Compose dependency declarations affect startup, and what is the difference between dependency order and readiness?
+
+### Question 28
+
+How are health checks, scaling, logs, and build settings represented and used in Docker Compose?
+
+### Question 29
+
+What is the difference between Docker Compose and Docker for building, starting, and managing applications?
+
+### Question 30
+
+How can Docker Compose support local development and integration testing of a machine-learning application?
