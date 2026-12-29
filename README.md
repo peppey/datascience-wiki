@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **254/635**
+✅  Articles completed: **255/647**
 
 ---
 
@@ -142,6 +142,7 @@
 <details>
 <summary>01 FOUNDATIONS</summary>
 
+- [CONVERGENCE CRITERIA](docs/01-mathematical-foundations/03-optimization/01-foundations/convergence-criteria.md)
 - [DUALITY ✅](docs/01-mathematical-foundations/03-optimization/01-foundations/duality.md)
 - [FOUNDATIONS](docs/01-mathematical-foundations/03-optimization/01-foundations/foundations.md)
 - [INTERIOR POINT METHODS ✅](docs/01-mathematical-foundations/03-optimization/01-foundations/interior-point-methods.md)
@@ -171,7 +172,9 @@
 <summary>04 NONLINEAR OPTIMIZATION</summary>
 
 - [LAGRANGE MULTIPLIERS](docs/01-mathematical-foundations/03-optimization/04-nonlinear-optimization/lagrange-multipliers.md)
+- [LINE SEARCH](docs/01-mathematical-foundations/03-optimization/04-nonlinear-optimization/line-search.md)
 - [NEWTON METHOD](docs/01-mathematical-foundations/03-optimization/04-nonlinear-optimization/newton-method.md)
+- [QUASI NEWTON METHODS](docs/01-mathematical-foundations/03-optimization/04-nonlinear-optimization/quasi-newton-methods.md)
 - [SADDLE POINTS](docs/01-mathematical-foundations/03-optimization/04-nonlinear-optimization/saddle-points.md)
 
 </details>
@@ -269,9 +272,11 @@
 - [BETA DISTRIBUTION ✅](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/beta-distribution.md)
 - [BINOMIAL DISTRIBUTION](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/binomial-distribution.md)
 - [EXPONENTIAL DISTRIBUTION ✅](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/exponential-distribution.md)
+- [MULTIVARIATE NORMAL DISTRIBUTION](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/multivariate-normal-distribution.md)
 - [NORMAL DISTRIBUTION ✅](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/normal-distribution.md)
 - [POISSON DISTRIBUTION ✅](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/poisson-distribution.md)
 - [STUDENT T DISTRIBUTION](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/student-t-distribution.md)
+- [WISHART DISTRIBUTION](docs/01-mathematical-foundations/05-probability-theory/02-distributions/01-common-distributions/wishart-distribution.md)
 
 </details>
 
@@ -348,6 +353,7 @@
 - [EXPECTATION MAXIMIZATION ✅](docs/01-mathematical-foundations/06-statistics/02-estimation/expectation-maximization.md)
 - [MAXIMUM LIKELIHOOD ESTIMATION](docs/01-mathematical-foundations/06-statistics/02-estimation/maximum-likelihood-estimation.md)
 - [METHOD OF MOMENTS](docs/01-mathematical-foundations/06-statistics/02-estimation/method-of-moments.md)
+- [PARAMETER IDENTIFIABILITY](docs/01-mathematical-foundations/06-statistics/02-estimation/parameter-identifiability.md)
 - [POINT ESTIMATION](docs/01-mathematical-foundations/06-statistics/02-estimation/point-estimation.md)
 
 </details>
@@ -358,7 +364,9 @@
 - [CHI SQUARE TEST](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/chi-square-test.md)
 - [FOUNDATIONS](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/foundations.md)
 - [HOMOGENEITY TEST](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/homogeneity-test.md)
+- [MULTIPLE TESTING](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/multiple-testing.md)
 - [P VALUES](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/p-values.md)
+- [PERMUTATION TESTS](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/permutation-tests.md)
 - [STATISTICAL POWER ✅](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/statistical-power.md)
 - [T TEST ✅](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/t-test.md)
 - [Z TEST](docs/01-mathematical-foundations/06-statistics/03-hypothesis-testing/z-test.md)
@@ -375,7 +383,7 @@
 <details>
 <summary>05 CAUSAL INFERENCE</summary>
 
-- [CAUSAL INFERENCE](docs/01-mathematical-foundations/06-statistics/05-causal-inference/causal-inference.md)
+- [CAUSAL INFERENCE ✅](docs/01-mathematical-foundations/06-statistics/05-causal-inference/causal-inference.md)
 - [CONFOUNDING](docs/01-mathematical-foundations/06-statistics/05-causal-inference/confounding.md)
 - [DAGS](docs/01-mathematical-foundations/06-statistics/05-causal-inference/dags.md)
 
@@ -385,7 +393,10 @@
 <summary>06 COMPUTATIONAL STATISTICS</summary>
 
 - [BOOTSTRAP ✅](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/bootstrap.md)
+- [HAMILTONIAN MONTE CARLO](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/hamiltonian-monte-carlo.md)
+- [IMPORTANCE SAMPLING](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/importance-sampling.md)
 - [MARKOV CHAIN MONTE CARLO ✅](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/markov-chain-monte-carlo.md)
+- [MCMC DIAGNOSTICS](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/mcmc-diagnostics.md)
 - [MONTE CARLO SIMULATIONS ✅](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/monte-carlo-simulations.md)
 - [RANDOM NUMBER GENERATION ✅](docs/01-mathematical-foundations/06-statistics/06-computational-statistics/random-number-generation.md)
 
@@ -518,6 +529,7 @@
 <details>
 <summary>10 NUMERICS</summary>
 
+- [CHOLESKY DECOMPOSITION](docs/01-mathematical-foundations/10-numerics/cholesky-decomposition.md)
 - [LU DECOMPOSITION](docs/01-mathematical-foundations/10-numerics/lu-decomposition.md)
 - [NUMERICAL STABILITY ✅](docs/01-mathematical-foundations/10-numerics/numerical-stability.md)
 - [PSEUDOINVERSE ✅](docs/01-mathematical-foundations/10-numerics/pseudoinverse.md)
