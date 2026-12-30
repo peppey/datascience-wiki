@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **257/659**
+✅  Articles completed: **258/659**
 
 ---
 
@@ -1809,7 +1809,7 @@
 - [AGENT VERIFICATION AND QUALITY GATES ✅](docs/10-llm-engineering/02-tools-and-agents/agent-verification-and-quality-gates.md)
 - [AGENTIC WORKFLOWS VS AUTONOMOUS AGENTS](docs/10-llm-engineering/02-tools-and-agents/agentic-workflows-vs-autonomous-agents.md)
 - [AGENTS](docs/10-llm-engineering/02-tools-and-agents/agents.md)
-- [EVENT DRIVEN AGENT ARCHITECTURE](docs/10-llm-engineering/02-tools-and-agents/event-driven-agent-architecture.md)
+- [EVENT DRIVEN AGENT ARCHITECTURE ✅](docs/10-llm-engineering/02-tools-and-agents/event-driven-agent-architecture.md)
 - [FUNCTION CALLING](docs/10-llm-engineering/02-tools-and-agents/function-calling.md)
 - [MODEL CONTEXT PROTOCOL ✅](docs/10-llm-engineering/02-tools-and-agents/model-context-protocol.md)
 - [MULTI AGENT SYSTEMS AND ORCHESTRATION](docs/10-llm-engineering/02-tools-and-agents/multi-agent-systems-and-orchestration.md)
