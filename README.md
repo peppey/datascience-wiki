@@ -4,7 +4,7 @@
 
 ## PROGRESS
 
-✅  Articles completed: **255/647**
+✅  Articles completed: **257/659**
 
 ---
 
@@ -1800,8 +1800,20 @@
 <details>
 <summary>02 TOOLS AND AGENTS</summary>
 
+- [AGENT ARCHITECTURE AND AGENT LOOPS](docs/10-llm-engineering/02-tools-and-agents/agent-architecture-and-agent-loops.md)
+- [AGENT COMMUNICATION AND HANDOFFS](docs/10-llm-engineering/02-tools-and-agents/agent-communication-and-handoffs.md)
+- [AGENT EVALUATION AND BENCHMARKING](docs/10-llm-engineering/02-tools-and-agents/agent-evaluation-and-benchmarking.md)
+- [AGENT MEMORY AND CONTEXT MANAGEMENT](docs/10-llm-engineering/02-tools-and-agents/agent-memory-and-context-management.md)
+- [AGENT OBSERVABILITY AND COST CONTROL](docs/10-llm-engineering/02-tools-and-agents/agent-observability-and-cost-control.md)
+- [AGENT PERMISSIONS AND HUMAN IN THE LOOP](docs/10-llm-engineering/02-tools-and-agents/agent-permissions-and-human-in-the-loop.md)
+- [AGENT VERIFICATION AND QUALITY GATES ✅](docs/10-llm-engineering/02-tools-and-agents/agent-verification-and-quality-gates.md)
+- [AGENTIC WORKFLOWS VS AUTONOMOUS AGENTS](docs/10-llm-engineering/02-tools-and-agents/agentic-workflows-vs-autonomous-agents.md)
 - [AGENTS](docs/10-llm-engineering/02-tools-and-agents/agents.md)
+- [EVENT DRIVEN AGENT ARCHITECTURE](docs/10-llm-engineering/02-tools-and-agents/event-driven-agent-architecture.md)
 - [FUNCTION CALLING](docs/10-llm-engineering/02-tools-and-agents/function-calling.md)
+- [MODEL CONTEXT PROTOCOL ✅](docs/10-llm-engineering/02-tools-and-agents/model-context-protocol.md)
+- [MULTI AGENT SYSTEMS AND ORCHESTRATION](docs/10-llm-engineering/02-tools-and-agents/multi-agent-systems-and-orchestration.md)
+- [PLANNING AND TASK DECOMPOSITION](docs/10-llm-engineering/02-tools-and-agents/planning-and-task-decomposition.md)
 - [TOOL USE](docs/10-llm-engineering/02-tools-and-agents/tool-use.md)
 
 </details>
